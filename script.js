@@ -1,0 +1,1 @@
+{"id":"/script.js","path":"/script.js","sha":"48d56ced7642b7510a5adb728a1bea002b13eb68","mime_type":"application/javascript","size":659,"site_id":"26eae017-a87b-49fc-8153-9422d6dc0d1b","deploy_id":"69a94c3c320b7cf946b96c53"}
